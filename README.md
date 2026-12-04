@@ -9,7 +9,7 @@ The results are **associations, not causal effects**.
 | Document | Contents |
 |---|---|
 | [report.md](report.md) | Final report: question, data, unadjusted and adjusted results, verification, limitations. |
-| [verification.md](verification.md) | Karlo's manual checks (Checks 1–12), including the independent Excel calculation. |
+| [verification.md](verification.md) | Manual verification checks (Checks 1–12), including the independent Excel calculation. |
 | [mistakes.md](mistakes.md) | Error analysis: ten issues, how each was detected, and what was corrected. |
 | [reflection.md](reflection.md) | One-page reflection on using an AI agent for the analysis. |
 | [plan.md](plan.md) | The analysis plan, fixed before execution. |
