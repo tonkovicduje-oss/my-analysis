@@ -1,0 +1,6 @@
+metric,label,value,unit,note
+diff_weathersit_3_minus_1,mean(cnt | weathersit = 3) - mean(cnt | weathersit = 1),-3073.5004628201173,rentals/day,unadjusted association; point estimate only; no CI or test (C-006)
+mean_cnt_weathersit_1,mean(cnt | weathersit = 1),4876.7861771058315,rentals/day,unadjusted crude mean; all observed category-1 days
+mean_cnt_weathersit_3,mean(cnt | weathersit = 3),1803.2857142857142,rentals/day,unadjusted crude mean; all observed category-3 days
+n_weathersit_1,"n days, weathersit = 1",463,days,days contributing to the category-1 mean
+n_weathersit_3,"n days, weathersit = 3",21,days,days contributing to the category-3 mean

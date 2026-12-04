@@ -1,0 +1,21 @@
+path,raw_diff_lines,normalized_diff_lines,normalized_equal,classification,detail
+results/autonomous/adjusted_model_autonomous.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/design_checks.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/diagnostics_autonomous.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/figures.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/final_verification.md,8,5,False,expected_clean_run_difference,8 raw diff lines; only the artifact count differs (clean run has no prior 07 log and no hand-written docs).
+results/autonomous/input_manifest.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/00_hash_gate.log,7,0,True,metadata_only,7 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/01_design_checks.log,10,0,True,metadata_only,10 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/02_primary_contrast.log,7,0,True,metadata_only,7 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/03_adjusted_model.log,7,0,True,metadata_only,7 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/04_diagnostics.log,10,0,True,metadata_only,10 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/05_cross_check.log,7,0,True,metadata_only,7 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/06_plots.log,7,0,True,metadata_only,7 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/logs/07_final_verify.log,10,5,False,expected_clean_run_difference,10 raw diff lines; only the artifact count differs (clean run has no prior 07 log and no hand-written docs).
+results/autonomous/model_fit.txt,10,0,True,metadata_only,10 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/primary_contrast.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/autonomous/self_check.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/workflow/diagnostics.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.
+results/workflow/model_summary.txt,10,0,True,metadata_only,10 raw diff lines; equal after masking timestamps and absolute paths.
+results/workflow/prepare_log.md,5,0,True,metadata_only,5 raw diff lines; equal after masking timestamps and absolute paths.

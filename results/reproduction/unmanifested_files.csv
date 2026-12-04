@@ -1,0 +1,5 @@
+path,bytes,sha256,note
+results/autonomous/artifacts_manifest.csv,3432,28910875d5c264e7f1d94a1da78af49057b920ac612aca89b94dc34bfcecce18,"Not listed in results/autonomous/artifacts_manifest.csv, so its hash is not covered by that manifest."
+results/autonomous/environment.csv,462,b05082260b6031be6233c9b2196bd092eccc066bf62fcae64e03719616e2016d,"Not listed in results/autonomous/artifacts_manifest.csv, so its hash is not covered by that manifest."
+results/autonomous/final_verification.md,1089,cc912d69d49f7c45c84e1a06a815f09cfcb111075e6cfb591faf5d872f5424c4,"Not listed in results/autonomous/artifacts_manifest.csv, so its hash is not covered by that manifest."
+results/autonomous/run_manifest.csv,860,cd225febf535557e36f1011e0f930814dd80107256256e98fd1dc545391ec4bc,"Not listed in results/autonomous/artifacts_manifest.csv, so its hash is not covered by that manifest."

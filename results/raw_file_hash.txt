@@ -1,0 +1,14 @@
+Raw file integrity record
+=========================
+file          : data/raw/day.csv
+sha256        : a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be
+algorithm     : SHA-256
+size_bytes    : 57569
+file_mtime    : 2026-12-02T19:34:49+01:00
+computed_at   : 2026-12-02T20:16:51+01:00
+computed_by   : src/00_audit.py
+
+Notes:
+- data/raw/ is treated as immutable; this file records what was
+  audited so later runs can prove the input did not change.
+- Re-running src/00_audit.py regenerates this record.

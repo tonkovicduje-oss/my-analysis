@@ -1,0 +1,9 @@
+path,width,height,pixels_equal,note
+results/autonomous/figures/daily_rentals.png,1500,675,True,byte-identical
+results/autonomous/figures/residuals_vs_date.png,1350,675,True,byte-identical
+results/autonomous/figures/residuals_vs_fitted.png,1125,750,True,byte-identical
+results/autonomous/figures/weather_means.png,1125,750,True,byte-identical
+results/workflow/daily_rentals.png,1380,735,True,byte-identical
+results/workflow/residuals_vs_date.png,1200,675,True,byte-identical
+results/workflow/residuals_vs_fitted.png,1200,675,True,byte-identical
+results/workflow/weather_means.png,1170,735,True,byte-identical
