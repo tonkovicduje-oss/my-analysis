@@ -1,0 +1,8 @@
+weekday,holiday_days,weekday_label_inferred,all_days
+0,0,Sunday,105
+1,15,Monday,105
+2,1,Tuesday,104
+3,1,Wednesday,104
+4,2,Thursday,104
+5,2,Friday,104
+6,0,Saturday,105

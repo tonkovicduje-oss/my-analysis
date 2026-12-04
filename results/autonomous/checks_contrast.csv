@@ -1,0 +1,6 @@
+check,value,expected,status
+"cnt = casual + registered, max abs difference",0,0,PASS
+negative count values,0,0,PASS
+rows read,731,731,PASS
+rows used,731,731,PASS
+rows dropped,0,0,PASS

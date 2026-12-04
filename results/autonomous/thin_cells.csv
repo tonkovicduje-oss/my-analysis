@@ -1,0 +1,4 @@
+table,cells_checked,cells_zero,cells_1_to_4,zero_detail,thin_detail
+weathersit x mnth,36,3,8,"weathersit=3, mnth=5; weathersit=3, mnth=6; weathersit=3, mnth=8","weathersit=3, mnth=1 (n=1); weathersit=3, mnth=2 (n=1); weathersit=3, mnth=3 (n=2); weathersit=3, mnth=4 (n=2); weathersit=3, mnth=7 (n=1); weathersit=3, mnth=9 (n=3); weathersit=3, mnth=11 (n=3); weathersit=3, mnth=12 (n=3)"
+weathersit x yr,6,0,0,,
+weathersit x weekday,21,1,5,"weathersit=3, weekday=5","weathersit=3, weekday=0 (n=1); weathersit=3, weekday=1 (n=2); weathersit=3, weekday=2 (n=4); weathersit=3, weekday=4 (n=3); weathersit=3, weekday=6 (n=4)"

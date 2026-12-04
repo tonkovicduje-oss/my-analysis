@@ -1,0 +1,11 @@
+# Reflection on using an AI agent for data analysis
+
+I used OpenCode to study how daily bike rentals differed across weather categories. I first supervised the analysis one step at a time, then had a fresh session carry out the analysis independently. I wanted to see whether I could check the result myself and whether two runs would reach the same conclusion.
+
+The most useful check for me was calculating the main difference in Excel from the raw data. Category 3 averaged about 1,803 rentals per day and category 1 about 4,877. Subtracting the full-precision means gave me 3,073.50 fewer rentals per day in category 3, the same result OpenCode reported. This also made me pay attention to which number I was checking. My Excel calculation verified the simple difference between two groups. The adjusted estimate of 1,981.52 fewer rentals came from the regression, so I checked its agreement across the two saved model outputs separately.
+
+One problem appeared even though both runs produced identical coefficients and confidence intervals. The autonomous report said a statistical correction was turned on. When the saved code and settings were checked, they showed that the correction was off. The report had described a software default incorrectly. Comparing the final numbers alone would have missed that error. Next time, if an agent makes a claim about a model setting, I would ask it to show where the code sets it or how it verified the default.
+
+A second problem involved three CSV files whose stored values had been rounded after the analysis. Their file hashes had changed, even though the results looked the same at the precision I was reading. The original files were recovered and checked against their recorded hashes. We could establish what changed, but the evidence did not establish which program caused it. In future, I would keep my spreadsheet checks in a separate workbook and use the saved results as read-only references.
+
+My main takeaway is that different checks answer different questions. Excel helped me understand the headline result, comparing runs exposed a misleading explanation, and file hashes showed whether an output had changed. I would use an agent for this kind of project again, but I would decide how to verify each important claim before accepting its explanation.

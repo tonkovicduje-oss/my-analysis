@@ -1,0 +1,10 @@
+$ uv run python src/autonomous/07_final_verify.py
+started  : 2026-12-03T15:53:57Z
+finished : 2026-12-03T15:53:58Z
+exit code: 0
+
+--- stdout ---
+sha256=a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be match=True artifacts=37
+
+--- stderr ---
+

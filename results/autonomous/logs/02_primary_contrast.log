@@ -1,0 +1,12 @@
+$ uv run python src/autonomous/02_primary_contrast.py
+started  : 2026-12-03T15:53:48Z
+finished : 2026-12-03T15:53:49Z
+exit code: 0
+
+--- stdout ---
+rows_in=731 rows_used=731 dropped=0
+n_by_cat={1: 463, 2: 247, 3: 21, 4: 0}
+mean1=4876.786177 mean3=1803.285714 gap=-3073.500463
+
+--- stderr ---
+

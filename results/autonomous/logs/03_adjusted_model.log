@@ -1,0 +1,12 @@
+$ uv run python src/autonomous/03_adjusted_model.py
+started  : 2026-12-03T15:53:49Z
+finished : 2026-12-03T15:53:52Z
+exit code: 0
+
+--- stdout ---
+nobs=731 rank=25 r2=0.829030 adj_r2=0.823218
+C(weathersit, Treatment(reference=1))[T.2]: est=-456.048900 se=87.150157 ci=[-626.860069, -285.237732] p=1.66862e-07
+C(weathersit, Treatment(reference=1))[T.3]: est=-1981.520674 se=267.747468 ci=[-2506.296068, -1456.745280] p=1.35461e-13
+
+--- stderr ---
+

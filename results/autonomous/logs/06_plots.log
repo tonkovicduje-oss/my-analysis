@@ -1,0 +1,10 @@
+$ uv run python src/autonomous/06_plots.py
+started  : 2026-12-03T15:53:55Z
+finished : 2026-12-03T15:53:57Z
+exit code: 0
+
+--- stdout ---
+means plotted={1: 4876.786, 2: 4035.862, 3: 1803.286} n={1: 463.0, 2: 247.0, 3: 21.0} series_rows=731
+
+--- stderr ---
+

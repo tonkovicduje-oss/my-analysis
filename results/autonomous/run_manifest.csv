@@ -1,0 +1,9 @@
+script,started_utc,finished_utc,exit_code,log
+src/autonomous/00_hash_gate.py,2026-12-03T15:53:46Z,2026-12-03T15:53:47Z,0,logs/00_hash_gate.log
+src/autonomous/01_design_checks.py,2026-12-03T15:53:47Z,2026-12-03T15:53:48Z,0,logs/01_design_checks.log
+src/autonomous/02_primary_contrast.py,2026-12-03T15:53:48Z,2026-12-03T15:53:49Z,0,logs/02_primary_contrast.log
+src/autonomous/03_adjusted_model.py,2026-12-03T15:53:49Z,2026-12-03T15:53:52Z,0,logs/03_adjusted_model.log
+src/autonomous/04_diagnostics.py,2026-12-03T15:53:52Z,2026-12-03T15:53:55Z,0,logs/04_diagnostics.log
+src/autonomous/05_cross_check.py,2026-12-03T15:53:55Z,2026-12-03T15:53:55Z,0,logs/05_cross_check.log
+src/autonomous/06_plots.py,2026-12-03T15:53:55Z,2026-12-03T15:53:57Z,0,logs/06_plots.log
+src/autonomous/07_final_verify.py,2026-12-03T15:53:57Z,2026-12-03T15:53:58Z,0,logs/07_final_verify.log

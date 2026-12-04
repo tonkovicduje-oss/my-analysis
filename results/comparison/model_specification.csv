@@ -1,0 +1,18 @@
+item,workflow,autonomous,match,note,workflow_source,autonomous_source
+planned_formula,"cnt ~ C(weathersit, ref=1) + temp + hum + windspeed + C(mnth) + C(yr) + C(weekday) + holiday","cnt ~ C(weathersit, ref=1) + temp + hum + windspeed + C(mnth) + C(yr) + C(weekday) + holiday",yes,"Plan text uses C(weathersit, ref=1).",plan.md section 5 (pre-specified); echoed in results/autonomous/model_fit.txt,results/autonomous/model_fit.txt
+estimated_formula,"cnt ~ C(weathersit, Treatment(reference=1)) + temp + hum + windspeed + C(mnth) + C(yr) + C(weekday) + holiday","cnt ~ C(weathersit, Treatment(reference=1)) + temp + hum + windspeed + C(mnth) + C(yr) + C(weekday) + holiday",yes,Patsy translation: Treatment(reference=1) replaces ref=1.,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+reference_weathersit,1,1,yes,Both estimated against clear/partly-cloudy days.,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+reference_mnth,1,1,yes,Default treatment contrast.,results/workflow/model_summary.txt,results/autonomous/implementation_choices.md
+reference_yr,0,0,yes,Default treatment contrast; 0 = 2011.,results/workflow/model_summary.txt,results/autonomous/implementation_choices.md
+reference_weekday,"0 (Sunday, inferred)","0 (Sunday, inferred)",yes,Default treatment contrast; weekday coding is inferred.,results/workflow/model_summary.txt,results/autonomous/implementation_choices.md
+covariance,HAC / Newey-West,HAC / Newey-West,yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+kernel,Bartlett,Bartlett,yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+maxlags,7,7,yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+finite_sample_correction_actual,off (False); use_correction not passed,off (False); use_correction not passed,yes,"statsmodels 0.15.0 base/covtype.py, HAC branch: use_correction = kwds.get(""use_correction"", False)",src/workflow/03_model.py fit call; statsmodels source,src/autonomous/03_adjusted_model.py fit call; statsmodels source
+finite_sample_correction_claimed_in_prose,off (correct: 'without small sample correction'),on (incorrect: 'finite-sample correction on'),no,Autonomous claim contradicts its own statsmodels note and the installed default.,results/workflow/model_summary.txt,results/autonomous/model_fit.txt line 21; results/autonomous/implementation_choices.md line 67
+use_t,False (normal/z inference),False (explicit),yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+ci_basis,"normal (z), 95%","normal (z), 95%",yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+z_0.975,not stored,1.959963984540054,not_stored,Workflow states normal/z basis but does not store the critical value.,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+input_preparation,"data/raw/day.csv -> data/derived/workflow_daily.csv (date-sorted, 16 columns, 0 exclusions)","data/raw/day.csv read directly (date-sorted, 16 columns, 0 exclusions)",different_by_design,Derived file is hash-pinned in results/workflow/manifest.csv.,results/workflow/prepare_log.md,results/autonomous/input_manifest.md
+statsmodels_version,not stored in run results,0.15.0,not_stored,"Comparison environment uses statsmodels 0.15.0; both runs' coefficients are identical, but the workflow run did not persist its package version.",results/workflow/prepare_log.md (no statsmodels row),results/autonomous/environment.csv
+python_version,3.15.2,3.15.2,yes,,results/workflow/prepare_log.md,results/autonomous/environment.csv

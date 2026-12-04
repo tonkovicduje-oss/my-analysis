@@ -1,0 +1,10 @@
+quantity,value,formula_or_definition,note
+sample_sd_residuals,801.009078,sqrt(SSE / (n - 1)),n = 731; denominator 730; labelled 'SD of residuals' in workflow and 'sample residual SD (ddof=1)' in autonomous.
+residual_standard_error,814.510182,sqrt(SSE / df_resid),df_resid = 706; labelled 'residual standard error' in autonomous only.
+implied_sse_from_sample_sd,468379346.4180394,801.009078^2 * 730,Implied SSE from the saved sample SD.
+implied_sse_from_residual_standard_error,468379346.62666124,814.510182^2 * 706,Implied SSE from the saved residual standard error.
+implied_sse_absolute_difference,0.20862185955047607,abs(SSE_a - SSE_b),Should be zero up to stored rounding if both describe the same fit.
+implied_sse_relative_difference,4.4541216665393884e-10,"abs(SSE_a - SSE_b) / mean(SSE_a, SSE_b)",Relative difference.
+ratio_rse_to_sample_sd,1.0168551198367317,RSE / sample SD,Observed ratio.
+expected_ratio_sqrt_730_over_706,1.016855119610272,sqrt(730 / 706),Expected ratio if both use the same SSE and differ only by denominator.
+ratio_difference,2.2645973984936063e-10,abs(observed ratio - expected ratio),Difference attributable to stored rounding.

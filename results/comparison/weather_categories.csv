@@ -1,0 +1,9 @@
+run,weathersit,n,share_of_731,mean_cnt,sd_cnt,se_mean_cnt,median_cnt,min_cnt,max_cnt,sum_cnt,n_diff,mean_diff,sd_diff,median_diff,shared_field_max_abs_diff,note
+workflow,1,463,0.6333789329685362,4876.7861771058315,1879.4839889103655,,4844.0,,,,0.0,0.0,0.0,0.0,0.0,unadjusted; sample SD (ddof=1)
+autonomous,1,463,0.6333789329685362,4876.7861771058315,1879.4839889103655,87.34702845089677,4844.0,431.0,8714.0,2257952.0,,,,,0.0,
+workflow,2,247,0.3378932968536252,4035.862348178138,1809.1099182808396,,4040.0,,,,0.0,0.0,0.0,0.0,0.0,unadjusted; sample SD (ddof=1)
+autonomous,2,247,0.3378932968536252,4035.862348178138,1809.1099182808396,115.11090755504526,4040.0,605.0,8362.0,996858.0,,,,,0.0,
+workflow,3,21,0.028727770177838577,1803.2857142857142,1240.2844489413364,,1817.0,,,,0.0,0.0,0.0,0.0,0.0,unadjusted; sample SD (ddof=1)
+autonomous,3,21,0.028727770177838577,1803.2857142857142,1240.2844489413364,270.65225574048884,1817.0,22.0,4639.0,37869.0,,,,,0.0,
+workflow,4,0,0.0,,,,,,,,0.0,,,,,"no observed days; mean, SD and median undefined (not zero)"
+autonomous,4,0,0.0,,,,,,,0.0,,,,,,no observed days; mean undefined (not zero)

@@ -1,0 +1,36 @@
+check,value,expected,status
+row count,731,731,PASS
+column count,16,16,PASS
+columns as expected,instant|dteday|season|yr|mnth|holiday|weekday|workingday|weathersit|temp|atemp|hum|windspeed|casual|registered|cnt,instant|dteday|season|yr|mnth|holiday|weekday|workingday|weathersit|temp|atemp|hum|windspeed|casual|registered|cnt,PASS
+duplicate dates,0,0,PASS
+missing cells,0,0,PASS
+dates strictly increasing,True,True,PASS
+date range,2011-01-01 to 2012-12-31,2011-01-01 to 2012-12-31,PASS
+yr dtype integer,int64,integer,PASS
+mnth dtype integer,int64,integer,PASS
+holiday dtype integer,int64,integer,PASS
+weekday dtype integer,int64,integer,PASS
+workingday dtype integer,int64,integer,PASS
+weathersit dtype integer,int64,integer,PASS
+cnt dtype integer,int64,integer,PASS
+yr values,"[0, 1]","[0, 1]",PASS
+mnth range,1-12,1-12,PASS
+holiday values,"[0, 1]","[0, 1]",PASS
+weekday range,0-6,0-6,PASS
+workingday values,"[0, 1]","[0, 1]",PASS
+weathersit values observed,"[1, 2, 3]","1, 2, 3",PASS
+temp non-negative,min=0.05913040,>= 0,PASS
+temp within 0-1,"min=0.05913040, max=0.86166700",0 <= x <= 1,PASS
+atemp non-negative,min=0.07906960,>= 0,PASS
+atemp within 0-1,"min=0.07906960, max=0.84089600",0 <= x <= 1,PASS
+hum non-negative,min=0.00000000,>= 0,PASS
+hum within 0-1,"min=0.00000000, max=0.97250000",0 <= x <= 1,PASS
+windspeed non-negative,min=0.02239170,>= 0,PASS
+windspeed within 0-1,"min=0.02239170, max=0.50746300",0 <= x <= 1,PASS
+weekday matches 0=Sunday..6=Saturday inference,0,0 mismatches,PASS
+holiday days total,21,21,PASS
+non-Monday holiday days,6,6,PASS
+category 3 days in 2011 (yr=0),15,15,PASS
+category 3 days in 2012 (yr=1),6,6,PASS
+design matrix columns,25,25,PASS
+design matrix rank equals columns,25,25,PASS

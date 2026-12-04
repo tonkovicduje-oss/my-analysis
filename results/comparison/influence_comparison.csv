@@ -1,0 +1,16 @@
+measure,run,rank,date,weathersit,cnt,fitted,residual,cooks_d,leverage,std_resid,source
+cooks_d,workflow,1,2012-10-29,3,22,,,0.063482,0.076872,-4.3656,results/workflow/diagnostics.md section 6.1
+cooks_d,workflow,2,2012-11-22,1,2425,,,0.044515,0.080228,-3.5719,results/workflow/diagnostics.md section 6.1
+cooks_d,workflow,3,2012-10-30,2,1096,,,0.040659,0.039972,-4.941,results/workflow/diagnostics.md section 6.1
+cooks_d,workflow,4,2011-07-04,2,6043,,,0.033817,0.074767,3.2345,results/workflow/diagnostics.md section 6.1
+cooks_d,workflow,5,2012-12-25,2,1013,,,0.03125,0.082347,-2.9506,results/workflow/diagnostics.md section 6.1
+cooks_d,autonomous,1,2012-10-29,3,22,3438.395466911691,-3416.395466911691,0.06348179199797921,,-4.3655675735346495,results/autonomous/influence_top.csv
+cooks_d,autonomous,2,2012-11-22,1,2425,5215.202921947742,-2790.2029219477417,0.0445148527474368,,-3.5718993223826994,results/autonomous/influence_top.csv
+cooks_d,autonomous,3,2012-10-30,2,1096,5039.241065453007,-3943.2410654530067,0.040658999119944,,-4.940998979666531,results/autonomous/influence_top.csv
+cooks_d,autonomous,4,2011-07-04,2,6043,3508.8635297661076,2534.1364702338924,0.03381673101064655,,3.2345049343813437,results/autonomous/influence_top.csv
+cooks_d,autonomous,5,2012-12-25,2,1013,3315.2087761765224,-2302.2087761765224,0.03124996187362712,,-2.9505911225942203,results/autonomous/influence_top.csv
+abs_std_resid,autonomous,1,2012-10-30,2,1096,5039.241065453007,-3943.2410654530067,0.040658999119944,,-4.940998979666531,results/autonomous/influence_top.csv
+abs_std_resid,autonomous,2,2012-10-29,3,22,3438.395466911691,-3416.395466911691,0.06348179199797921,,-4.3655675735346495,results/autonomous/influence_top.csv
+abs_std_resid,autonomous,3,2012-12-24,2,920,3911.5198447868793,-2991.5198447868793,0.019460255168383223,,-3.7362365049778568,results/autonomous/influence_top.csv
+abs_std_resid,autonomous,4,2012-11-22,1,2425,5215.202921947742,-2790.2029219477417,0.0445148527474368,,-3.5718993223826994,results/autonomous/influence_top.csv
+abs_std_resid,autonomous,5,2012-05-14,2,2843,5693.283399658995,-2850.283399658995,0.015344927620239562,,-3.552180762279603,results/autonomous/influence_top.csv

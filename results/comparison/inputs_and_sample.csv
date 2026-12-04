@@ -1,0 +1,17 @@
+metric,workflow,autonomous,match,note,workflow_source,autonomous_source
+input_path,data/derived/workflow_daily.csv,data/raw/day.csv,different_by_design,Workflow reads the hash-pinned derived file; autonomous reads the raw file directly.,results/workflow/model_summary.txt,results/autonomous/input_manifest.md
+input_sha256,75c2c56f116c9ebbd9bcb06087c2b7fffc7b8f8225dd37d388aa7e1996cf19dc,a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be,different_by_design,Both hashes match their own pinned records.,results/workflow/model_summary.txt,results/autonomous/input_manifest.md
+rows_read,731,731,yes,,results/workflow/prepare_log.md,results/autonomous/checks.csv
+rows_used,731,731,yes,,results/workflow/prepare_log.md,results/autonomous/checks_contrast.csv
+rows_dropped,0,0,yes,"No filter, merge or exclusion in either run.",results/workflow/prepare_log.md,results/autonomous/checks_contrast.csv
+columns,16,16,yes,,results/workflow/prepare_log.md,results/autonomous/checks.csv
+date_first,2011-01-01,2011-01-01,yes,,results/workflow/prepare_log.md,results/autonomous/checks.csv
+date_last,2012-12-31,2012-12-31,yes,,results/workflow/prepare_log.md,results/autonomous/checks.csv
+model_n,731,731,yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+model_k,25,25,yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+df_resid,706,706,yes,,results/workflow/model_summary.txt,results/autonomous/model_fit.txt
+design_rank,25,25,yes,,results/workflow/diagnostics.md,results/autonomous/diagnostics_summary.csv
+category3_days,21,21,yes,,results/workflow/weather_summary.csv,results/autonomous/primary_contrast.csv
+category4_days,0,0,yes,Category 4 is not estimable in either run.,results/workflow/weather_summary.csv,results/autonomous/primary_contrast.csv
+holiday_days,,21,not_stored,Workflow results do not persist the holiday-day count; the same holiday term is in both formulas.,results/workflow/model_summary.txt,results/autonomous/holiday_weekday.csv
+crude_gap_3_minus_1,-3073.5004628201173,-3073.5004628201173,yes,Unadjusted point estimate only in both runs.,results/workflow/headline.csv,results/autonomous/primary_contrast.csv

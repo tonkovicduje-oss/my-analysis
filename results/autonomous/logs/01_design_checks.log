@@ -1,0 +1,12 @@
+$ uv run python src/autonomous/01_design_checks.py
+started  : 2026-12-03T15:53:47Z
+finished : 2026-12-03T15:53:48Z
+exit code: 0
+
+--- stdout ---
+checks=35 failed=0 weathersit_counts={1: 463, 2: 247, 3: 21, 4: 0} rank=25/25 cond=34.008
+
+--- stderr ---
+C:\Users\Karlo\my-analysis\src\autonomous\01_design_checks.py:119: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  inferred = (d["dteday"].dt.dayofweek + 1) % 7
+

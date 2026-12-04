@@ -1,0 +1,16 @@
+diagnostic,value,note
+design_matrix_rank,25,equals 25 columns
+condition_number_2norm,34.008153,scale-dependent
+durbin_watson,1.068670,2.0 = no first-order autocorrelation
+breusch_godfrey_lm_stat,176.122534,nlags=7
+breusch_godfrey_lm_p,1.283e-34,"chi2, df=7"
+breusch_godfrey_f_stat,31.695454,nlags=7
+breusch_godfrey_f_p,2.91572e-38,F version
+min_fitted_cnt,-1274.975352,rentals/day
+n_negative_fitted,3,linear model can predict below zero
+residual_mean,2.712310e-13,OLS with intercept
+residual_sd_sample_ddof1,801.009078,"sample SD, rentals/day"
+max_abs_residual,3943.241065,rentals/day
+max_cooks_d,0.063482,4/n = 0.005472
+n_cooks_above_4_over_n,43,reported only
+max_param_diff_vs_step03,0.000e+00,same specification refit

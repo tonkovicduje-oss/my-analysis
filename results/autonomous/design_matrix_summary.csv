@@ -1,0 +1,8 @@
+property,value
+rows,731
+columns_including_intercept,25
+matrix_rank,25
+exact_collinearity,no
+condition_number_2norm,34.008153
+smallest_singular_value,1.205187e+00
+largest_singular_value,40.986182

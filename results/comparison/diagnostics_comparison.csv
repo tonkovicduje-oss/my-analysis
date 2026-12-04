@@ -1,0 +1,24 @@
+metric,workflow_value,autonomous_value,absolute_difference,tolerance,status,workflow_source,autonomous_source,note
+model_n,731.0,731.0,0.0,0.0,exact,model_summary.txt,model_fit.txt,
+model_k,25.0,25.0,0.0,0.0,exact,model_summary.txt,model_fit.txt,
+df_resid,706.0,706.0,0.0,0.0,exact,model_summary.txt,model_fit.txt,
+design_rank,25.0,25.0,0.0,0.0,exact,diagnostics.md,diagnostics_summary.csv,
+condition_number,34.01,34.008153,0.0018469999999979336,0.005,within_display_precision,diagnostics.md,diagnostics_summary.csv,Workflow stores 2 decimal places; autonomous stores 6.
+r_squared,0.829,0.8290296421,2.9642100000004667e-05,0.0005,within_display_precision,model_summary.txt,model_fit.txt,Workflow stores 3 decimal places; autonomous stores 10.
+adjusted_r_squared,0.823,0.8232176186,0.00021761860000002464,0.0005,within_display_precision,model_summary.txt,model_fit.txt,Workflow stores 3 decimal places; autonomous stores 10.
+residual_mean,0.0,2.71231e-13,2.71231e-13,5e-07,within_display_precision,diagnostics.md,diagnostics_summary.csv,Both are zero to the displayed precision.
+residual_sd_sample_ddof1,801.0091,801.009078,2.199999994445534e-05,5e-05,within_display_precision,diagnostics.md,diagnostics_summary.csv,"Sample SD, denominator n-1 = 730."
+residual_standard_error,,814.510182,,,not_stored,diagnostics.md,model_fit.txt,Workflow does not store sqrt(SSE/df_resid).
+minimum_residual,-3943.24,,,,not_stored,diagnostics.md,diagnostics_autonomous.md,"Autonomous stores maximum absolute residual, not signed min/max."
+maximum_residual,2604.66,,,,not_stored,diagnostics.md,diagnostics_autonomous.md,"Autonomous stores maximum absolute residual, not signed min/max."
+maximum_absolute_residual,3943.24,3943.241065,0.001065000000380678,0.005,within_display_precision,diagnostics.md,diagnostics_summary.csv,"Workflow value is abs(minimum residual), 3943.24."
+minimum_fitted,-1274.98,-1274.975352,0.004648000000088359,0.005,within_display_precision,diagnostics.md,diagnostics_summary.csv,
+negative_fitted,3.0,3.0,0.0,0.0,exact,diagnostics.md,diagnostics_summary.csv,
+durbin_watson,1.0687,1.06867,2.999999999997449e-05,5e-05,within_display_precision,diagnostics.md,diagnostics_summary.csv,Workflow stores 4 decimal places; autonomous stores 6.
+breusch_godfrey_lm,176.1225,176.122534,3.399999999942338e-05,5e-05,within_display_precision,diagnostics.md,diagnostics_summary.csv,
+breusch_godfrey_lm_p,1.283e-34,1.283e-34,0.0,0.0,exact,diagnostics.md,diagnostics_summary.csv,Both files store the same displayed value.
+breusch_godfrey_f,31.6955,31.695454,4.5999999997548e-05,5e-05,within_display_precision,diagnostics.md,diagnostics_summary.csv,
+breusch_godfrey_f_p,2.91572e-38,2.91572e-38,0.0,0.0,exact,diagnostics.md,diagnostics_summary.csv,
+max_cooks_d,0.063482,0.063482,0.0,5e-07,exact,diagnostics.md,diagnostics_summary.csv,Workflow stores 6 decimal places.
+n_cooks_above_4_over_n,43.0,43.0,0.0,0.0,exact,diagnostics.md,diagnostics_summary.csv,4/n threshold in workflow file = 0.005472.
+max_param_diff_vs_step03,,0.0,,,not_stored,diagnostics.md,diagnostics_summary.csv,Workflow did not refit the model for diagnostics.

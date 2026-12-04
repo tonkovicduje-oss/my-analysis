@@ -1,0 +1,6 @@
+weathersit,n,mean_cnt,sd_cnt,se_mean_cnt,median_cnt,min_cnt,max_cnt,sum_cnt,note
+1,463,4876.7861771058315,1879.4839889103655,87.34702845089677,4844.0,431.0,8714.0,2257952,
+2,247,4035.862348178138,1809.1099182808396,115.11090755504526,4040.0,605.0,8362.0,996858,
+3,21,1803.2857142857142,1240.2844489413364,270.65225574048884,1817.0,22.0,4639.0,37869,
+4,0,,,,,,,0,no observed days; mean undefined (not zero)
+3 minus 1,,-3073.5004628201173,,,,,,,"crude difference, rentals per day; point estimate only, no confidence interval (pre-agreed)"

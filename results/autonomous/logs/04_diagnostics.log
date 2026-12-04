@@ -1,0 +1,13 @@
+$ uv run python src/autonomous/04_diagnostics.py
+started  : 2026-12-03T15:53:52Z
+finished : 2026-12-03T15:53:55Z
+exit code: 0
+
+--- stdout ---
+rank=25 cond=34.008 dw=1.068670 bg_lm=176.122534 bg_p=1.283e-34
+min_fitted=-1274.975 n_negative_fitted=3 max_param_diff=0.000e+00
+
+--- stderr ---
+C:\Users\Karlo\my-analysis\src\autonomous\04_diagnostics.py:54: FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  bg_stat, bg_p, bg_f, bg_fp = acorr_breusch_godfrey(res, nlags=7)
+

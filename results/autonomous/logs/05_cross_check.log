@@ -1,0 +1,10 @@
+$ uv run python src/autonomous/05_cross_check.py
+started  : 2026-12-03T15:53:55Z
+finished : 2026-12-03T15:53:55Z
+exit code: 0
+
+--- stdout ---
+stdlib n={2: 247, 1: 463, 3: 21} total={2: 996858, 1: 2257952, 3: 37869} gap=-3073.500463 max_diff=0.000e+00 ok=True
+
+--- stderr ---
+

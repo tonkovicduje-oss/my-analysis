@@ -1,0 +1,78 @@
+Adjusted OLS model - autonomous implementation
+=============================================
+Produced by src/autonomous/03_adjusted_model.py at 2026-12-03T15:53:51Z
+
+Formula as fixed in plan.md : cnt ~ C(weathersit, ref=1) + temp + hum + windspeed + C(mnth) + C(yr) + C(weekday) + holiday
+Formula as estimated (patsy): cnt ~ C(weathersit, Treatment(reference=1)) + temp + hum + windspeed + C(mnth) + C(yr) + C(weekday) + holiday
+  Translation note: patsy does not accept `ref=` inside C();
+  Treatment(reference=1) is the same reference category and the same model.
+
+N observations              : 731
+Rank of design matrix       : 25
+Degrees of freedom (model)  : 24
+Degrees of freedom (resid)  : 706
+R-squared                   : 0.8290296421
+Adjusted R-squared          : 0.8232176186
+Residual standard error   : 814.510182  (sqrt(SSE/df_resid); not the same denominator as a sample SD)
+
+Covariance: HAC / Newey-West
+  kernel          : Bartlett
+  maxlags         : 7
+  use_correction  : statsmodels default (finite-sample correction on)
+  inference       : use_t=False, p-values and CIs from the normal distribution
+  z(0.975)        : 1.959963984540054
+  manual vs statsmodels CI max abs difference: 0.000e+00
+
+Coefficient table (all terms): results/autonomous/coefficients.csv
+Weather coefficients        : results/autonomous/weathersit_coefficients.csv
+
+Full statsmodels summary follows.
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    cnt   R-squared:                       0.829
+Model:                            OLS   Adj. R-squared:                  0.823
+Method:                 Least Squares   F-statistic:                     104.4
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):          1.29e-213
+Time:                        16:53:51   Log-Likelihood:                -5924.1
+No. Observations:                 731   AIC:                         1.190e+04
+Df Residuals:                     706   BIC:                         1.201e+04
+Df Model:                          24                                         
+Covariance Type:                  HAC                                         
+==============================================================================================================
+                                                 coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------
+Intercept                                   1561.8155    283.801      5.503      0.000    1005.576    2118.054
+C(weathersit, Treatment(reference=1))[T.2]  -456.0489     87.150     -5.233      0.000    -626.860    -285.238
+C(weathersit, Treatment(reference=1))[T.3] -1981.5207    267.747     -7.401      0.000   -2506.296   -1456.745
+C(mnth)[T.2]                                 131.2283    134.286      0.977      0.328    -131.967     394.424
+C(mnth)[T.3]                                 838.6858    217.510      3.856      0.000     412.374    1264.998
+C(mnth)[T.4]                                1321.4447    237.113      5.573      0.000     856.713    1786.177
+C(mnth)[T.5]                                1546.7591    306.574      5.045      0.000     945.885    2147.633
+C(mnth)[T.6]                                1285.5543    386.664      3.325      0.001     527.707    2043.402
+C(mnth)[T.7]                                 751.9751    438.784      1.714      0.087    -108.025    1611.975
+C(mnth)[T.8]                                1150.1176    395.798      2.906      0.004     374.367    1925.868
+C(mnth)[T.9]                                1939.9776    354.264      5.476      0.000    1245.633    2634.322
+C(mnth)[T.10]                               2046.4923    281.953      7.258      0.000    1493.874    2599.110
+C(mnth)[T.11]                               1443.2020    257.891      5.596      0.000     937.746    1948.658
+C(mnth)[T.12]                                905.8915    362.117      2.502      0.012     196.155    1615.628
+C(yr)[T.1]                                  2016.4004    104.387     19.317      0.000    1811.806    2220.994
+C(weekday)[T.1]                              235.5455     98.349      2.395      0.017      42.785     428.306
+C(weekday)[T.2]                              317.1434    103.825      3.055      0.002     113.650     520.637
+C(weekday)[T.3]                              377.8726    103.278      3.659      0.000     175.452     580.294
+C(weekday)[T.4]                              389.4636     95.743      4.068      0.000     201.810     577.117
+C(weekday)[T.5]                              418.7022     99.031      4.228      0.000     224.604     612.800
+C(weekday)[T.6]                              429.8173     92.483      4.648      0.000     248.553     611.081
+temp                                        4629.9235    786.460      5.887      0.000    3088.490    6171.357
+hum                                        -1477.5290    349.063     -4.233      0.000   -2161.680    -793.378
+windspeed                                  -3286.6508    470.515     -6.985      0.000   -4208.843   -2364.459
+holiday                                     -738.5017    260.702     -2.833      0.005   -1249.468    -227.535
+==============================================================================
+Omnibus:                      113.944   Durbin-Watson:                   1.069
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              265.116
+Skew:                          -0.843   Prob(JB):                     2.70e-58
+Kurtosis:                       5.421   Cond. No.                         34.0
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 7 lags and without small sample correction
