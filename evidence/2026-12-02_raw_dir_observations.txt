@@ -1,0 +1,45 @@
+# Raw directory observations during the session (2026-12-02)
+
+Transcript excerpts, recorded because `data/raw/` changed contents during the
+audit and no project action caused it.
+
+## Observation 1 — first listing (early in session)
+
+```
+Name        Length   LastWriteTime
+hour.csv   1156736  02/12/2026 19:34:49
+Readme.txt    5607  02/12/2026 19:34:49
+```
+
+`day.csv` was reported missing by a directory listing at this point, although a
+later glob did find it — see Observation 2.
+
+## Observation 2 — re-listing minutes later
+
+```
+Mode   Length Name
+-a----  57569 day.csv
+-a----   5607 Readme.txt
+```
+
+`hour.csv` is absent. `day.csv` and `Readme.txt` both carry mtime
+`02/12/2026 19:34:49`.
+
+## Observation 3 — final recursive listing
+
+```
+FullName                                       Length
+C:\Users\Karlo\my-analysis\data\raw\day.csv     57569
+C:\Users\Karlo\my-analysis\data\raw\Readme.txt   5607
+```
+
+## Interpretation
+
+- The project did not write to, move, or delete anything in `data/raw/`.
+- `hour.csv` (1,156,736 bytes) was present and then absent; `day.csv`
+  (57,569 bytes) was absent from one listing and then present.
+- Most likely a sync/copy tool was still settling the folder. This is a
+  hypothesis, not a confirmed cause.
+- Consequence: only `day.csv` was audited. Its hash is pinned in
+  `results/raw_file_hash.txt`. If hourly data is needed later, re-check the
+  folder and hash whatever is there before use.

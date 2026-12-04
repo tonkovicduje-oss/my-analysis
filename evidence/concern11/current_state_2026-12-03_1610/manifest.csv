@@ -1,0 +1,12 @@
+output_path,produced_by,kind,rows,bytes,sha256,created_utc,note
+data/derived/workflow_daily.csv,src/workflow/01_prepare.py,derived_data,731,56839,75c2c56f116c9ebbd9bcb06087c2b7fffc7b8f8225dd37d388aa7e1996cf19dc,2026-12-02T20:06:09+00:00,"validated, date-sorted daily file; 16 raw columns; no exclusions"
+results/workflow/prepare_log.md,src/workflow/01_prepare.py,log,,5408,d838e9a893bd78682b21469b77b8a8edb40eb09c35d13a6774b3158115a7d145,2026-12-02T20:06:09+00:00,step 1 validation log and row-count reconciliation
+results/workflow/weather_summary.csv,src/workflow/02_describe.py,table,4,401,bb4f25b37d4906ac7a737cd011327cf278e2193eb6eee30005baf0cd55ff37ed,2026-12-02T20:10:01+00:00,"count, mean, sample SD and median of cnt by weathersit"
+results/workflow/headline.csv,src/workflow/02_describe.py,table,5,653,791b627a05fa6c8509f862291a1059b73c81172d9c40ec949b0cd0871a33f47e,2026-12-02T20:10:01+00:00,unadjusted headline: mean(cnt | weathersit = 3) - mean(cnt | weathersit = 1)
+results/workflow/coefficients.csv,src/workflow/03_model.py,table,25,4067,e26448674bcc35205b8216777d468fd2aefe5323a365333dde1086857d9901ea,2026-12-02T20:14:20+00:00,OLS coefficients with HAC(maxlags=7) standard errors and 95% CIs
+results/workflow/model_summary.txt,src/workflow/03_model.py,text,,5639,6f405a55271ff2e2fea1342b376698eb47c5c2a471dfa16eac942c58084fb845,2026-12-02T20:14:22+00:00,"model specification, run identity and statsmodels summary"
+results/workflow/diagnostics.md,src/workflow/03_model.py,diagnostics,,6584,09dcfc00a1c609618dd52ee3fc3addf2c16145f9d0a844f3a58425f85f23baf3,2026-12-02T20:14:22+00:00,"design-matrix, residual, serial-correlation and influence diagnostics"
+results/workflow/residuals_vs_fitted.png,src/workflow/03_model.py,figure,,105077,eefbc07176290658fb2505901c2612f400460326d31106637abde2cb45346140,2026-12-02T20:14:22+00:00,residuals against fitted values
+results/workflow/residuals_vs_date.png,src/workflow/03_model.py,figure,,115286,9694b6a2fe247fd9e36d1b57ba6405cb08eadbf7aae6da713a17dfec942893cd,2026-12-02T20:14:22+00:00,residuals against date
+results/workflow/weather_means.png,src/workflow/04_plot.py,figure,,50709,89e64546ba5720cafbb9a1ccf2918407b8f83bdcd1d1304a250c1417267c36a9,2026-12-02T22:36:21+00:00,unadjusted mean cnt by weathersit with category counts
+results/workflow/daily_rentals.png,src/workflow/04_plot.py,figure,,172780,05f89dba5f63976d6a9bd5cef54bb924a96f8adb61713e086d5b01d214495ea5,2026-12-02T22:36:21+00:00,daily cnt over time with category-3 days marked

@@ -1,0 +1,28 @@
+Concern 11 repair verification
+2026-12-03 16:25:36
+
+=== all 11 manifest entries ===
+MATCH data/derived/workflow_daily.csv
+MATCH results/workflow/prepare_log.md
+MATCH results/workflow/weather_summary.csv
+MATCH results/workflow/headline.csv
+MATCH results/workflow/coefficients.csv
+MATCH results/workflow/model_summary.txt
+MATCH results/workflow/diagnostics.md
+MATCH results/workflow/residuals_vs_fitted.png
+MATCH results/workflow/residuals_vs_date.png
+MATCH results/workflow/weather_means.png
+MATCH results/workflow/daily_rentals.png
+
+manifest_rows=11 mismatches=[]
+
+=== raw and derived inputs ===
+data/raw/day.csv                  a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be
+data/derived/workflow_daily.csv   75c2c56f116c9ebbd9bcb06087c2b7fffc7b8f8225dd37d388aa7e1996cf19dc
+raw_matches_expected=True
+derived_matches_expected=True
+
+=== restored file line endings ===
+weather_summary.csv: bytes=401 crlf=0 lf=5 sha=bb4f25b37d4906ac7a737cd011327cf278e2193eb6eee30005baf0cd55ff37ed
+headline.csv: bytes=653 crlf=0 lf=6 sha=791b627a05fa6c8509f862291a1059b73c81172d9c40ec949b0cd0871a33f47e
+coefficients.csv: bytes=4067 crlf=0 lf=26 sha=e26448674bcc35205b8216777d468fd2aefe5323a365333dde1086857d9901ea

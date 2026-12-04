@@ -1,0 +1,5 @@
+weathersit,n,mean_cnt,sd_cnt,median_cnt,status,note
+1,463,4876.786177,1879.483989,4844,observed,unadjusted; sample SD (ddof=1)
+2,247,4035.862348,1809.109918,4040,observed,unadjusted; sample SD (ddof=1)
+3,21,1803.285714,1240.284449,1817,observed,unadjusted; sample SD (ddof=1)
+4,0,,,,undefined,"no observed days; mean, SD and median undefined (not zero)"
