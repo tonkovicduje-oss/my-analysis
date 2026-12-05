@@ -33,7 +33,7 @@ reconstructed.
 - **Attributed to the agent** means the agent found the problem while running or
   reading back its own output. **Attributed to the user** means I found it.
   Entries 1–8 were all found by the agent and are **not** attributed to me;
-  his `verification.md` checks were made after those fixes and did not detect any
+  my `verification.md` checks were made after those fixes and did not detect any
   of them. Entry 9 was user-detected. Entry 10 was flagged by the agent's manifest
   re-hash and raised by the user as Concern 11.
 - The pre-fix versions of console output and files were overwritten on re-run,

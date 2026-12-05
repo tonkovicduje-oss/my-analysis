@@ -4,7 +4,7 @@
 no result files have been created.** `results/` currently contains only the data
 audit (`data_audit.md`, `raw_file_hash.txt`) produced by `src/00_audit.py`.
 
-Owner: Karlo. Plan written 2026-12-02.
+Owner: Duje. Plan written 2026-12-02.
 
 ---
 
